@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lamma_chat_app.twa",
+        "sha256_cert_fingerprints": ["CB:2F:51:3C:A9:3C:44:4A:E9:70:A7:AD:A5:FD:D8:1F:4D:EB:13:74:D6:10:D7:66:6C:60:E8:7E:E9:97:16:96"]
+      }
+    }]
